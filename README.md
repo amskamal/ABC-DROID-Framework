@@ -33,24 +33,6 @@ The **Attribute-Biased Classifier (ABC)** is a custom classifier that leverages 
 
 ---
 
-## Repository Structure
-
-```
-ABC-DROID-Framework/
-├── Data-preparation-&-cleaning/   # Preprocessing notebooks and scripts
-├── Malgenome/                     # Experiments on the Malgenome dataset
-│   ├── mRMR.py                    # mRMR feature selection implementation
-│   ├── ABC.py                     # ABC classifier implementation
-│   └── *.ipynb                    # Jupyter notebooks for experiments
-├── Tuandromd/                     # Experiments on the Tuandromd dataset
-│   ├── mRMR.py
-│   ├── ABC.py
-│   └── *.ipynb
-└── README.md
-```
-
----
-
 ## Dependencies
 
 ```bash
